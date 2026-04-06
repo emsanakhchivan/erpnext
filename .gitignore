@@ -19,3 +19,23 @@ node_modules/
 .backportrc.json
 # Aider AI Chat
 .aider*
+
+# Translation build scripts (temporary)
+_add_translations.py
+extract_translations.py
+generate_az_csv.py
+generate_az_csv_backup.py
+extracted_strings.txt
+extracted_translatable_strings.txt
+untranslated_list.txt
+_untrans.txt
+_untrans_list.txt
+_untranslated.json
+
+# Temporary i18n build files
+erpnext/i18n/
+*.ipynb
+erpnext_colab.ipynb
+
+# Claude config
+.claude/
